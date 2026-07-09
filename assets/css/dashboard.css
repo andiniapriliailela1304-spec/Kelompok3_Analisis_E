@@ -1,0 +1,449 @@
+/* ==========================================
+   GLOBAL
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F4F7FC;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+
+/* ==========================================
+   WRAPPER
+========================================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar{
+
+    width:270px;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    bottom:0;
+
+    background:#0B1F4D;
+
+    color:#fff;
+
+    overflow-y:auto;
+
+    z-index:1000;
+
+}
+
+.logo-area{
+
+    padding:30px 20px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+}
+
+.logo{
+
+    width:80px;
+
+    margin-bottom:10px;
+
+}
+
+.logo-area h4{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:5px;
+
+}
+
+.logo-area small{
+
+    color:#C7D2FE;
+
+}
+
+/* ==========================================
+   MENU
+========================================== */
+
+.menu{
+
+    padding:20px;
+
+}
+
+.menu-title{
+
+    color:#9CA3AF;
+
+    font-size:13px;
+
+    margin:18px 0 10px;
+
+    font-weight:600;
+
+}
+
+.menu li{
+
+    margin-bottom:8px;
+
+}
+
+.menu li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:white;
+
+    padding:12px 15px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.menu li a:hover{
+
+    background:#1E88E5;
+
+}
+
+.menu li.active a{
+
+    background:#FFC107;
+
+    color:#0B1F4D;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.main-content{
+
+    margin-left:270px;
+
+    width:calc(100% - 270px);
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar{
+
+    height:75px;
+
+    background:white;
+
+    padding:0 30px;
+
+    display:flex;
+
+    align-items:center;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+}
+
+.navbar .container-fluid{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.navbar h3{
+
+    color:#0B1F4D;
+
+    font-weight:700;
+
+}
+
+.dropdown-toggle{
+
+    border:none;
+
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.content{
+
+    flex:1;
+
+    padding:30px;
+
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.card-dashboard{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.05);
+
+}
+
+.card-dashboard h6{
+
+    color:#6B7280;
+
+}
+
+.card-dashboard h2{
+
+    font-size:36px;
+
+    margin-top:8px;
+
+    color:#0B1F4D;
+
+    font-weight:700;
+
+}
+
+.mahasiswa,
+.barang,
+.pinjam,
+.rusak{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:30px;
+
+}
+
+.mahasiswa .icon{
+
+    background:#2563EB;
+
+}
+
+.barang .icon{
+
+    background:#10B981;
+
+}
+
+.pinjam .icon{
+
+    background:#F59E0B;
+
+}
+
+.rusak .icon{
+
+    background:#EF4444;
+
+}
+
+/* ==========================================
+   GRAFIK
+========================================== */
+
+canvas{
+
+    width:100%!important;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    background:white;
+
+    padding:18px 30px;
+
+    margin-top:auto;
+
+    border-top:1px solid #E5E7EB;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.sidebar{
+
+    width:80px;
+
+}
+
+.logo{
+
+    width:50px;
+
+}
+
+.logo-area h4,
+.logo-area small,
+.menu-title,
+.menu li span{
+
+    display:none;
+
+}
+
+.menu li a{
+
+    justify-content:center;
+
+}
+
+.main-content{
+
+    margin-left:80px;
+
+    width:calc(100% - 80px);
+
+}
+
+}
+/* ==========================
+   CHART
+========================== */
+
+.chart-container{
+
+    position: relative;
+
+    width: 100%;
+
+    height: 320px;
+
+}
+
+.chart-container canvas{
+
+    width:100% !important;
+
+    height:100% !important;
+
+}
+
+@media(max-width:768px){
+
+.sidebar{
+
+    display:none;
+
+}
+
+.main-content{
+
+    margin-left:0;
+
+    width:100%;
+
+}
+
+.navbar{
+
+    padding:15px;
+
+    height:auto;
+
+}
+
+.content{
+
+    padding:20px;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+}
